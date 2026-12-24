@@ -1,3 +1,7 @@
+-- Set leader before loading plugins so <leader> mappings use <Space>
+vim.g.mapleader = " "
+vim.keymap.set("n", "<Space>", "<nop>")
+
 require("plugins")
 
 -- Row lines
@@ -43,9 +47,6 @@ vim.opt.fileformat = "unix"
 -- ----------------
 
 -- Bindings
-
-vim.keymap.set("n", "Space", "<nop>")
-vim.g.mapleader = " "
 
 -- Clipboard
 vim.keymap.set("v", "<leader>y", '"+y', { silent = true })
